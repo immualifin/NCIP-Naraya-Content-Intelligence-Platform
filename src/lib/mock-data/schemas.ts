@@ -1,0 +1,100 @@
+import type { SchemaDocument } from "@/lib/types";
+
+export const mockSchemas: SchemaDocument[] = [
+  {
+    id: "sch-1",
+    type: "Organization",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "PT. Naraya Telematika",
+      url: "https://naraya.co.id",
+      logo: "https://naraya.co.id/logo.png",
+      description: "Perusahaan teknologi informasi yang berfokus pada solusi jaringan, keamanan siber, dan transformasi digital",
+      foundingDate: "2010-03-15",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Gedung Naraya, Jl. Jenderal Sudirman Kav. 52-53",
+        addressLocality: "Jakarta Selatan",
+        addressCountry: "ID",
+        postalCode: "12190",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: "+62-21-2995-1234",
+        contactType: "sales",
+        email: "info@naraya.co.id",
+      },
+    },
+    isValid: true,
+    createdAt: "2026-06-01T00:00:00Z",
+  },
+  {
+    id: "sch-2",
+    type: "Article",
+    articleId: "art-1",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "Panduan Lengkap Keamanan Jaringan untuk Enterprise di Indonesia",
+      author: { "@type": "Organization", name: "PT. Naraya Telematika" },
+      publisher: { "@type": "Organization", name: "PT. Naraya Telematika" },
+      datePublished: "2026-06-25",
+      dateModified: "2026-06-25",
+      description: "Panduan komprehensif keamanan jaringan untuk enterprise di Indonesia",
+    },
+    isValid: true,
+    createdAt: "2026-06-25T10:00:00Z",
+  },
+  {
+    id: "sch-3",
+    type: "FAQ",
+    articleId: "art-1",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        { "@type": "Question", name: "Apa itu Zero Trust Security?", acceptedAnswer: { "@type": "Answer", text: "Zero Trust adalah model keamanan yang mengasumsikan tidak ada pengguna atau perangkat yang dapat dipercaya secara default..." } },
+        { "@type": "Question", name: "Berapa biaya managed security services?", acceptedAnswer: { "@type": "Answer", text: "Biaya bervariasi tergantung pada ukuran organisasi, cakupan layanan, dan SLA..." } },
+      ],
+    },
+    isValid: true,
+    createdAt: "2026-06-25T10:00:00Z",
+  },
+  {
+    id: "sch-4",
+    type: "LocalBusiness",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      name: "PT. Naraya Telematika",
+      image: "https://naraya.co.id/office.jpg",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Gedung Naraya, Jl. Jenderal Sudirman Kav. 52-53",
+        addressLocality: "Jakarta Selatan",
+        addressCountry: "ID",
+      },
+      geo: { "@type": "GeoCoordinates", latitude: -6.2297, longitude: 106.8092 },
+      openingHours: "Mo-Fr 09:00-18:00",
+    },
+    isValid: true,
+    createdAt: "2026-06-15T00:00:00Z",
+  },
+  {
+    id: "sch-5",
+    type: "BreadcrumbList",
+    articleId: "art-1",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://naraya.co.id" },
+        { "@type": "ListItem", position: 2, name: "Articles", item: "https://naraya.co.id/articles" },
+        { "@type": "ListItem", position: 3, name: "Panduan Lengkap Keamanan Jaringan untuk Enterprise di Indonesia" },
+      ],
+    },
+    isValid: true,
+    createdAt: "2026-06-25T10:00:00Z",
+  },
+];
